@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header  {
+    display: flex;
+    background-color: black;
+    color: white;
+    padding: 20px;
+     justify-content: space-between;
+}
+
+.container {
+     display: flex;
+    justify-content: space-between;     
+    margin-right: 2px;  
+}
+
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin-left: 10px;
+  font-size: 20px ;
+}
+
+nav a:hover { 
+    color: green;
+}
+ 
+.avatar {
+    background-color: gainsboro;
+    display: flex;   
+}
+.avatar img {
+    display: flex;
+    text-align: center;
+    padding: 50px;
+    border-radius: 50%;
+    gap: 20px  ;
+}
+
+.avatar p {
+        text-align: center;
+        padding: 40px;
+}
+
+.work {
+    padding: 40px;
+  text-align: left;
+}
+
+.job-list {
+    display: grid;                      
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 20px;                              
+  justify-items: center;               
+  margin-top: 20px ;
+}
+
+.job {
+    color: white;
+     width: 500px;
+  height: 50px;
+  background-color: black;
+  border: 2px solid gray;
+  border-radius: 10px;
+  display: flex;                  
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: 0.3s;
+  cursor: pointer;  
+}
+
+.job:hover {
+    background-color: green;
+    
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: aquamarine ;
+    box-shadow:10px skyblue ;
+}
